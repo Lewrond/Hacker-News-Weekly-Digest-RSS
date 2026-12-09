@@ -3,7 +3,9 @@
 
 Each feed item covers one ISO week (Monday 00:00 UTC to the following Monday)
 and lists that week's top stories by points, taken from the HN Algolia API.
-History is kept in data/digests.json; the feed is written to docs/feed.xml.
+History is kept in data/digests.json; the feed is written to docs/feed.xml,
+and each week also gets its own page, docs/weeks/<week>.html, which its feed
+item links to (so readers that open the link get that week's list).
 
 Usage:
   python build_feed.py               # add last completed week
@@ -32,6 +34,7 @@ SITE_URL = os.environ.get("SITE_URL", "https://example.github.io/hn-weekly/")
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA_FILE = os.path.join(ROOT, "data", "digests.json")
 FEED_FILE = os.path.join(ROOT, "docs", "feed.xml")
+WEEKS_DIR = os.path.join(ROOT, "docs", "weeks")
 API = "https://hn.algolia.com/api/v1/search"
 
 
@@ -109,19 +112,66 @@ def x(s):
     return html.escape(s, quote=True)
 
 
+def week_title(d):
+    start = datetime.fromisoformat(d["week_start"])
+    end = start + timedelta(days=6)
+    return f"Top HN stories: {start:%d %b} – {end:%d %b %Y}"
+
+
+def week_url(key):
+    return SITE_URL.rstrip("/") + f"/weeks/{key}.html"
+
+
+def render_week_page(key, d):
+    title = html.escape(week_title(d))
+    pub = (datetime.fromisoformat(d["week_start"]) + timedelta(days=7)).date().isoformat()
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta property="og:title" content="{title}">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="{pub}">
+<link rel="canonical" href="{html.escape(week_url(key))}">
+<link rel="alternate" type="application/rss+xml" title="{html.escape(FEED_TITLE)}" href="../feed.xml">
+<style>body{{font:16px/1.5 system-ui,sans-serif;max-width:40rem;margin:3rem auto;padding:0 1rem}}li{{margin:.5em 0}}</style>
+</head>
+<body>
+<article>
+<h1>{title}</h1>
+<p>The {len(d["stories"])} most upvoted Hacker News stories posted this week.</p>
+{render_item_html(d["stories"])}
+</article>
+</body>
+</html>
+"""
+
+
+def write_week_pages(digests):
+    """One page per week in the feed; pages for weeks no longer kept are removed."""
+    os.makedirs(WEEKS_DIR, exist_ok=True)
+    for key, d in digests.items():
+        with open(os.path.join(WEEKS_DIR, f"{key}.html"), "w", encoding="utf-8") as f:
+            f.write(render_week_page(key, d))
+    for name in os.listdir(WEEKS_DIR):
+        if name.endswith(".html") and name[:-5] not in digests:
+            os.remove(os.path.join(WEEKS_DIR, name))
+
+
 def render_feed(digests):
     now = format_datetime(datetime.now(timezone.utc))
     items = []
     for key in sorted(digests, reverse=True):
         d = digests[key]
         start = datetime.fromisoformat(d["week_start"])
-        end = start + timedelta(days=6)
         pub = format_datetime(start + timedelta(days=7))  # published after week ends
-        title = f"Top HN stories: {start:%d %b} – {end:%d %b %Y}"
+        title = week_title(d)
         body = render_item_html(d["stories"])
         items.append(f"""  <item>
     <title>{x(title)}</title>
-    <link>{x(SITE_URL)}#{key}</link>
+    <link>{x(week_url(key))}</link>
     <guid isPermaLink="false">hn-weekly-{key}</guid>
     <pubDate>{pub}</pubDate>
     <description>{x(body)}</description>
@@ -150,7 +200,7 @@ def main():
 
     digests = {}
     if os.path.exists(DATA_FILE):
-        with open(DATA_FILE) as f:
+        with open(DATA_FILE, encoding="utf-8") as f:
             digests = json.load(f)
 
     this_week = week_start(datetime.now(timezone.utc))
@@ -170,9 +220,10 @@ def main():
 
     os.makedirs(os.path.dirname(DATA_FILE), exist_ok=True)
     os.makedirs(os.path.dirname(FEED_FILE), exist_ok=True)
-    with open(DATA_FILE, "w") as f:
+    with open(DATA_FILE, "w", encoding="utf-8") as f:
         json.dump(digests, f, indent=1, ensure_ascii=False)
-    with open(FEED_FILE, "w") as f:
+    write_week_pages(digests)
+    with open(FEED_FILE, "w", encoding="utf-8") as f:
         f.write(render_feed(digests))
     print(f"wrote {FEED_FILE} with {len(digests)} weekly items")
 
