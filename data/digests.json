@@ -1,0 +1,982 @@
+{
+ "2026-W46": {
+  "week_start": "2026-11-09T00:00:00+00:00",
+  "stories": [
+   {
+    "id": "50467087",
+    "title": "Jensen Huang resigns",
+    "url": "https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f",
+    "points": 4060,
+    "comments": 3493,
+    "author": "lldb"
+   },
+   {
+    "id": "50500963",
+    "title": "SpaceX catches the Starship to end Flight 15",
+    "url": "https://www.spacex.com/launches/starship-flight-15",
+    "points": 1767,
+    "comments": 1499,
+    "author": "ls612"
+   },
+   {
+    "id": "50489641",
+    "title": "FAA issues national ground stop – lifted 4.5 hours later",
+    "url": "https://www.nbcnews.com/news/us-news/faa-orders-nationwide-ground-stop-departing-flights-reasons-safety-rcna609247",
+    "points": 1657,
+    "comments": 1284,
+    "author": "zulln"
+   },
+   {
+    "id": "50450488",
+    "title": "Tim Peters has died",
+    "url": "https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028",
+    "points": 1446,
+    "comments": 208,
+    "author": "ayhanfuat"
+   },
+   {
+    "id": "50424581",
+    "title": "Foldable Flight: The Best Paper Airplanes",
+    "url": "https://www.foldableflight.com",
+    "points": 1301,
+    "comments": 169,
+    "author": "vismit2000"
+   },
+   {
+    "id": "50507303",
+    "title": "All AI-generated code should be Open Source",
+    "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
+    "points": 1293,
+    "comments": 674,
+    "author": "jcubic"
+   },
+   {
+    "id": "50459703",
+    "title": "Nvidia is preparing to oust Jensen Huang",
+    "url": "https://www.wsj.com/business/nvidia-is-preparing-to-oust-nvidia-ceo-jensen-huang-30f421ad",
+    "points": 1227,
+    "comments": 1645,
+    "author": "jbredeche"
+   },
+   {
+    "id": "50441707",
+    "title": "Smart home devices should work without the internet",
+    "url": "https://docodethatmatters.com/home-automation-overnight-success/",
+    "points": 1207,
+    "comments": 447,
+    "author": "skittleson"
+   },
+   {
+    "id": "50471731",
+    "title": "Service degradation on Microsoft 365",
+    "url": "https://status.cloud.microsoft/",
+    "points": 1176,
+    "comments": 998,
+    "author": "dkpk"
+   },
+   {
+    "id": "50493251",
+    "title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
+    "url": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
+    "points": 1117,
+    "comments": 652,
+    "author": "speckx"
+   },
+   {
+    "id": "50452455",
+    "title": "My AI agents found an unmapped Maya site?",
+    "url": "https://pietromiotti.com/latest/maya-site",
+    "points": 1036,
+    "comments": 393,
+    "author": "eyvindn"
+   },
+   {
+    "id": "50499017",
+    "title": "Lovable apps expose passport details and more than 200K private messages",
+    "url": "https://www.crissyfield.de/research/lovable-en/",
+    "points": 1011,
+    "comments": 387,
+    "author": "armcat"
+   },
+   {
+    "id": "50465829",
+    "title": "Anthropic IPO",
+    "url": "https://ipo.anthropic.com/us/",
+    "points": 1009,
+    "comments": 922,
+    "author": "josephljohnston"
+   },
+   {
+    "id": "50429906",
+    "title": "Claude Fable 5.2 and Mythos 5.2",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "points": 1000,
+    "comments": 8,
+    "author": "meetpateltech"
+   },
+   {
+    "id": "50456631",
+    "title": "AWS emulator",
+    "url": "https://github.com/aws/aws-emulator",
+    "points": 996,
+    "comments": 266,
+    "author": "super_linear"
+   },
+   {
+    "id": "50486482",
+    "title": "LibreOffice actually works 365 days a year",
+    "url": "https://twitter.com/LibreOffice/status/2121205272479998268",
+    "points": 960,
+    "comments": 294,
+    "author": "mksaunders2"
+   },
+   {
+    "id": "50442736",
+    "title": ".name Grandfathered",
+    "url": "https://neil.fraser.name/news/2026/11/10/",
+    "points": 938,
+    "comments": 212,
+    "author": "p4bl0"
+   },
+   {
+    "id": "50429068",
+    "title": "Claude Fable 5.2 and Mythos 5.2",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "points": 926,
+    "comments": 1054,
+    "author": "lairv"
+   },
+   {
+    "id": "50472038",
+    "title": "Rust 1.100",
+    "url": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/",
+    "points": 906,
+    "comments": 321,
+    "author": "mbStavola"
+   },
+   {
+    "id": "50422069",
+    "title": "Is Opus 5.5 nerfed? Thinking patterns changed on November 3",
+    "url": "https://twitter.com/shanemelaugh/status/2119192075505893695",
+    "points": 827,
+    "comments": 520,
+    "author": "rzk"
+   },
+   {
+    "id": "50477231",
+    "title": "Nvidia employees petition to bring back Jensen Huang",
+    "url": "https://www.wired.com/story/nvidia-employees-petition-for-jensen-huangs-return/",
+    "points": 820,
+    "comments": 697,
+    "author": "lavendermon"
+   },
+   {
+    "id": "50474959",
+    "title": "Reverse engineering my Coway air purifier to ditch the cloud",
+    "url": "https://scottjg.com/posts/2026-11-11-reverse-engineering-my-coway-air-purifier-to-ditch-the-cloud/",
+    "points": 806,
+    "comments": 225,
+    "author": "scottjg"
+   },
+   {
+    "id": "50470488",
+    "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
+    "url": "https://github.com/simpsoka/zigzag",
+    "points": 743,
+    "comments": 260,
+    "author": "simpsoka"
+   },
+   {
+    "id": "50429426",
+    "title": "Google Gemini routes personal Drive files and emails to human annotators",
+    "url": "https://github.com/thisisme6598/gemini_files/",
+    "points": 740,
+    "comments": 149,
+    "author": "gf74918"
+   },
+   {
+    "id": "50431058",
+    "title": "USPS now offers official ZIP Code boundary polygons",
+    "url": "https://postalpro.usps.com/zcb",
+    "points": 739,
+    "comments": 402,
+    "author": "munro"
+   },
+   {
+    "id": "50436640",
+    "title": "Amazon saves millions by replacing Sonnet 4.6 with Strands Decider",
+    "url": "https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/",
+    "points": 736,
+    "comments": 262,
+    "author": "aloukissas"
+   },
+   {
+    "id": "50438261",
+    "title": "Socratic Tutor",
+    "url": "https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md",
+    "points": 728,
+    "comments": 172,
+    "author": "tosh"
+   },
+   {
+    "id": "50458900",
+    "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
+    "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/",
+    "points": 684,
+    "comments": 710,
+    "author": "herpderperator"
+   },
+   {
+    "id": "50439193",
+    "title": "AlphaProof Code",
+    "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+    "points": 679,
+    "comments": 197,
+    "author": "ilreb"
+   },
+   {
+    "id": "50509411",
+    "title": "Microsoft 365 outage leads to chlorine gas poisoning of 15 hotel guests",
+    "url": "https://www1.wdr.de/nrw/rheinland/rhein-erft-kreis/technischer-defekt-chlor-phantasialand-100.html",
+    "points": 649,
+    "comments": 284,
+    "author": "DeepLogin"
+   }
+  ]
+ },
+ "2026-W47": {
+  "week_start": "2026-11-16T00:00:00+00:00",
+  "stories": [
+   {
+    "id": "50574968",
+    "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
+    "url": "https://alpo.ge/remark.pdf",
+    "points": 2935,
+    "comments": 2128,
+    "author": "iamronaldo"
+   },
+   {
+    "id": "50579568",
+    "title": "Hurried Announcement: Alessandro Masullo GRH",
+    "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
+    "points": 2454,
+    "comments": 1227,
+    "author": "jasondavies"
+   },
+   {
+    "id": "50522980",
+    "title": "Carnegie Mellon is putting computer science courses on YouTube for free",
+    "url": "https://www.cs.cmu.edu/learn/",
+    "points": 2390,
+    "comments": 333,
+    "author": "pcompeau"
+   },
+   {
+    "id": "50547374",
+    "title": "Unauthenticated remote code execution in Nginx",
+    "url": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities",
+    "points": 1521,
+    "comments": 649,
+    "author": "speedping"
+   },
+   {
+    "id": "50581260",
+    "title": "Inkling 2 Mini",
+    "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+    "points": 1493,
+    "comments": 298,
+    "author": "jasondavies"
+   },
+   {
+    "id": "50596133",
+    "title": "Toyota, Nissan, and Honda to standardize parts to lower costs",
+    "url": "https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/",
+    "points": 1406,
+    "comments": 743,
+    "author": "zdw"
+   },
+   {
+    "id": "50582069",
+    "title": "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
+    "url": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib",
+    "points": 1405,
+    "comments": 335,
+    "author": "rafaelc"
+   },
+   {
+    "id": "50535230",
+    "title": "GPT‑6.2 Astra and Sol",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "points": 1348,
+    "comments": 869,
+    "author": "jasondavies"
+   },
+   {
+    "id": "50530163",
+    "title": "New Evidence Shows School Phone Bans Are Gradually Improving Test Scores",
+    "url": "https://www.nytimes.com/2026/11/17/upshot/school-phone-bans-study-scores.html",
+    "points": 1312,
+    "comments": 649,
+    "author": "donohoe"
+   },
+   {
+    "id": "50589618",
+    "title": "Lean verification of the Riemann Hypothesis",
+    "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+    "points": 1252,
+    "comments": 1061,
+    "author": "g-b-r"
+   },
+   {
+    "id": "50538240",
+    "title": "Java4Shell: RCE in OpenJDK when processing Base64",
+    "url": "https://calif.io/java4shell/",
+    "points": 1188,
+    "comments": 342,
+    "author": "werrett"
+   },
+   {
+    "id": "50562754",
+    "title": "Anthropic’s Nasdaq debut",
+    "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
+    "points": 1148,
+    "comments": 2344,
+    "author": "wslh"
+   },
+   {
+    "id": "50552424",
+    "title": "Gemini 4 Neon",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "points": 1072,
+    "comments": 781,
+    "author": "yigitdemirag"
+   },
+   {
+    "id": "50597612",
+    "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
+    "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
+    "points": 1044,
+    "comments": 1013,
+    "author": "happosai"
+   },
+   {
+    "id": "50517488",
+    "title": "Many of Amazon’s Black Friday and Cyber Monday “deals” offered no savings",
+    "url": "http://groundworkcollaborative.org/news/amazons-decoy-deals-groundwork-investigation-reveals-nearly-1-in-3-black-friday-and-cyber-monday-deals-advertised-by-amazon-offered-no-savings-to-shoppers-nearly-1-in-10-w/",
+    "points": 978,
+    "comments": 559,
+    "author": "DeepLogin"
+   },
+   {
+    "id": "50514470",
+    "title": "How to make almost anything",
+    "url": "https://pub.cba.mit.edu/863.26/site/",
+    "points": 926,
+    "comments": 149,
+    "author": "o4c"
+   },
+   {
+    "id": "50519231",
+    "title": "Garage Door Spam",
+    "url": "https://blog.harrison.page/garage-door-spam/",
+    "points": 925,
+    "comments": 406,
+    "author": "harrisonpage"
+   },
+   {
+    "id": "50538994",
+    "title": "Quad9's withdrawal from France: A canary in the coal mine",
+    "url": "https://blog.cloudflare.com/quad9-withdrawal-from-france/",
+    "points": 917,
+    "comments": 458,
+    "author": "subset"
+   },
+   {
+    "id": "50563066",
+    "title": "Pancreatic cancer halted by virus injection in three patients",
+    "url": "https://www.newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients/",
+    "points": 897,
+    "comments": 157,
+    "author": "cybermango"
+   },
+   {
+    "id": "50513215",
+    "title": "Qwen4-Max",
+    "url": "https://qwen.ai/blog?id=qwen4-max",
+    "points": 884,
+    "comments": 486,
+    "author": "ilreb"
+   },
+   {
+    "id": "50602947",
+    "title": "What Happened to Silicon Valley?",
+    "url": "https://www.oreilly.com/radar/what-happened-to-silicon-valley/",
+    "points": 852,
+    "comments": 471,
+    "author": "greenyouse"
+   },
+   {
+    "id": "50554045",
+    "title": "We need smart people who give a shit",
+    "url": "https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/",
+    "points": 847,
+    "comments": 430,
+    "author": "ExMachina73"
+   },
+   {
+    "id": "50576855",
+    "title": "I'll never buy Framework hardware again",
+    "url": "https://poolp.org/posts/2026-11-20/ill-never-buy-framework-hardware-again/",
+    "points": 843,
+    "comments": 646,
+    "author": "unchar1"
+   },
+   {
+    "id": "50521045",
+    "title": "Technical issue at JPMorgan Chase triggers online banking delays for US banks",
+    "url": "https://apnews.com/article/bank-outage-chase-wells-fargo-truist-50fee2693c22f597fa6ca51a97ef2cda",
+    "points": 839,
+    "comments": 712,
+    "author": "samk3nny"
+   },
+   {
+    "id": "50576012",
+    "title": "Slopstrap – Make your site look hastily vibecoded",
+    "url": "https://slopstrap.mikelacher.com/",
+    "points": 827,
+    "comments": 153,
+    "author": "mlacher"
+   },
+   {
+    "id": "50542705",
+    "title": "AI is killing All About Berlin",
+    "url": "https://nicolasbouliane.com/blog/death-by-ai",
+    "points": 823,
+    "comments": 711,
+    "author": "grey-area"
+   },
+   {
+    "id": "50532613",
+    "title": "Brazil's tax authority open-sources its tax calculator on GitHub under MIT",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
+    "points": 791,
+    "comments": 266,
+    "author": "dvaplima"
+   },
+   {
+    "id": "50547620",
+    "title": "Inside Deutsche Bank",
+    "url": "https://www.inside-db.com/",
+    "points": 788,
+    "comments": 260,
+    "author": "gyre007"
+   },
+   {
+    "id": "50603845",
+    "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
+    "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+    "points": 786,
+    "comments": 321,
+    "author": "Retell15"
+   },
+   {
+    "id": "50583761",
+    "title": "Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?",
+    "url": "https://news.ycombinator.com/item?id=50583761",
+    "points": 761,
+    "comments": 871,
+    "author": "LetThingsBeDiff"
+   }
+  ]
+ },
+ "2026-W48": {
+  "week_start": "2026-11-23T00:00:00+00:00",
+  "stories": [
+   {
+    "id": "50611576",
+    "title": "Nvidia Reinstates Jensen Huang as CEO",
+    "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+    "points": 2871,
+    "comments": 3838,
+    "author": "jaz"
+   },
+   {
+    "id": "50614249",
+    "title": "Ladybird is now in alpha",
+    "url": "https://ladybird.org/posts/alpha/",
+    "points": 2492,
+    "comments": 748,
+    "author": "janvdberg"
+   },
+   {
+    "id": "50646108",
+    "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
+    "url": "https://scottaaronson.blog/?p=10379",
+    "points": 2057,
+    "comments": 1900,
+    "author": "Kotlopou"
+   },
+   {
+    "id": "50615308",
+    "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
+    "url": "https://twitter.com/ylecun/status/2124550037912920090",
+    "points": 2032,
+    "comments": 1206,
+    "author": "MrBuddyCasino"
+   },
+   {
+    "id": "50644817",
+    "title": "1Password Security Incident",
+    "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+    "points": 1729,
+    "comments": 744,
+    "author": "lxhrstn"
+   },
+   {
+    "id": "50611588",
+    "title": "Jensen Huang Reinstated as Nvidia CEO",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+    "points": 1715,
+    "comments": 4,
+    "author": "alanwong"
+   },
+   {
+    "id": "50676723",
+    "title": "Audible removes download option for purchased audiobooks",
+    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "points": 1542,
+    "comments": 565,
+    "author": "DeepLogin"
+   },
+   {
+    "id": "50609685",
+    "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
+    "url": "https://z.ai/blog/glm-5.4",
+    "points": 1191,
+    "comments": 387,
+    "author": "foohis"
+   },
+   {
+    "id": "50617499",
+    "title": "Per Arm's request, this site will be discontinued on 4 December 2026 :(",
+    "url": "https://arm.jonpalmisc.com/",
+    "points": 1191,
+    "comments": 296,
+    "author": "tech234a"
+   },
+   {
+    "id": "50660180",
+    "title": "AI made self-hosting fun again",
+    "url": "https://janlukas.blog/posts/ai-self-hosting",
+    "points": 1183,
+    "comments": 562,
+    "author": "jlelse"
+   },
+   {
+    "id": "50676672",
+    "title": "Farewell",
+    "url": "https://github.com/p-e-w/heretic/issues/601",
+    "points": 1182,
+    "comments": 463,
+    "author": "nolist_policy"
+   },
+   {
+    "id": "50606192",
+    "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
+    "url": "https://spelunkr.tv",
+    "points": 1108,
+    "comments": 189,
+    "author": "SockThief"
+   },
+   {
+    "id": "50637220",
+    "title": "The matrix multiplication exponent is nine fourths [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+    "points": 1082,
+    "comments": 619,
+    "author": "E-Reverance"
+   },
+   {
+    "id": "50678901",
+    "title": "Silently degrading the model's capabilities is sabotage",
+    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "points": 1058,
+    "comments": 405,
+    "author": "tosh"
+   },
+   {
+    "id": "50624497",
+    "title": "2035 came early",
+    "url": "https://fzakaria.com/2026/11/23/2035-came-early",
+    "points": 1044,
+    "comments": 383,
+    "author": "setheron"
+   },
+   {
+    "id": "50627340",
+    "title": "LLM agents work for their parent companies, not for you",
+    "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+    "points": 1038,
+    "comments": 417,
+    "author": "surprisetalk"
+   },
+   {
+    "id": "50690685",
+    "title": "Why I can't sell you a €1 email inbox",
+    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "points": 1003,
+    "comments": 494,
+    "author": "amaccuish"
+   },
+   {
+    "id": "50676390",
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "points": 999,
+    "comments": 399,
+    "author": "abedelez"
+   },
+   {
+    "id": "50693315",
+    "title": "Banned from Google?",
+    "url": "https://bannedfromgoogle.com/",
+    "points": 994,
+    "comments": 465,
+    "author": "ondas"
+   },
+   {
+    "id": "50638032",
+    "title": "Button Sounds – collection of professionally-recorded button clicks and presses",
+    "url": "https://buttons.joshwcomeau.com/",
+    "points": 918,
+    "comments": 138,
+    "author": "gaurang_tandon"
+   },
+   {
+    "id": "50622774",
+    "title": "New York Bans Subscription and Post-Purchase Fees on Cars",
+    "url": "https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription",
+    "points": 833,
+    "comments": 455,
+    "author": "DeepLogin"
+   },
+   {
+    "id": "50664325",
+    "title": "Claude sabotaging ML research tasks?",
+    "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+    "points": 833,
+    "comments": 347,
+    "author": "baobabKoodaa"
+   },
+   {
+    "id": "50663595",
+    "title": "Group chat where your AI talks behind your back",
+    "url": "https://construct22.com/",
+    "points": 747,
+    "comments": 299,
+    "author": "utiiiD"
+   },
+   {
+    "id": "50655664",
+    "title": "Tell HN: Happy Thanksgiving",
+    "url": "https://news.ycombinator.com/item?id=50655664",
+    "points": 725,
+    "comments": 159,
+    "author": "ericmay"
+   },
+   {
+    "id": "50620349",
+    "title": "Stalwart is now a drop-in replacement for Microsoft Exchange",
+    "url": "https://stalw.art/blog/microsoft-exchange-replacement/",
+    "points": 722,
+    "comments": 352,
+    "author": "shaunpud"
+   },
+   {
+    "id": "50647673",
+    "title": "The New York Times warns photographers not to update Photoshop over AI features",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+    "points": 696,
+    "comments": 559,
+    "author": "rmason"
+   },
+   {
+    "id": "50670757",
+    "title": "Michael Nielsen took down his book on neural nets",
+    "url": "https://neuralnetworksanddeeplearning.com/",
+    "points": 687,
+    "comments": 555,
+    "author": "brandonb"
+   },
+   {
+    "id": "50686688",
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "points": 667,
+    "comments": 323,
+    "author": "bloopernova"
+   },
+   {
+    "id": "50691466",
+    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+    "points": 650,
+    "comments": 638,
+    "author": "bifftastic"
+   },
+   {
+    "id": "50616933",
+    "title": "Apple removed my open-source app from EU App Stores after 9 years",
+    "url": "https://github.com/glushchenko/fsnotes/discussions/2056",
+    "points": 643,
+    "comments": 184,
+    "author": "fluder"
+   }
+  ]
+ },
+ "2026-W49": {
+  "week_start": "2026-11-30T00:00:00+00:00",
+  "stories": [
+   {
+    "id": "50730738",
+    "title": "NSA advises immediate transition to post-quantum cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "points": 2781,
+    "comments": 1300,
+    "author": "intunderflow"
+   },
+   {
+    "id": "50722317",
+    "title": "Warren Buffett has died",
+    "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+    "points": 2121,
+    "comments": 884,
+    "author": "United857"
+   },
+   {
+    "id": "50718402",
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "points": 1839,
+    "comments": 717,
+    "author": "mtw14"
+   },
+   {
+    "id": "50744748",
+    "title": "I wish we’d stop talking about how we’re going to cure cancer",
+    "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+    "points": 1298,
+    "comments": 852,
+    "author": "surprisetalk"
+   },
+   {
+    "id": "50772169",
+    "title": "Your Attention Costs $100k",
+    "url": "https://tornikeo.com/your-attention-costs-100k/",
+    "points": 1282,
+    "comments": 504,
+    "author": "tornikeo"
+   },
+   {
+    "id": "50775641",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "points": 1258,
+    "comments": 833,
+    "author": "aghuang"
+   },
+   {
+    "id": "50734452",
+    "title": "What to Make of the NSA Advisory",
+    "url": "https://words.filippo.io/nsa-advisory/",
+    "points": 1156,
+    "comments": 331,
+    "author": "jvdheyden"
+   },
+   {
+    "id": "50783703",
+    "title": "LLM UI smells and how to avoid them",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "points": 1141,
+    "comments": 364,
+    "author": "supermatt"
+   },
+   {
+    "id": "50698797",
+    "title": "People report Claude sabotages any ML-related projects/tasks",
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+    "points": 1130,
+    "comments": 377,
+    "author": "nvmdbljstm"
+   },
+   {
+    "id": "50749139",
+    "title": "Rex is now available to everyone",
+    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "points": 1112,
+    "comments": 383,
+    "author": "kylebarron"
+   },
+   {
+    "id": "50728302",
+    "title": "Don't Trust People Who Talk Like This",
+    "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+    "points": 1096,
+    "comments": 459,
+    "author": "baud147258"
+   },
+   {
+    "id": "50755448",
+    "title": "Qwen4-35B-A3B",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "points": 1032,
+    "comments": 254,
+    "author": "Philpax"
+   },
+   {
+    "id": "50736464",
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "points": 1009,
+    "comments": 237,
+    "author": "cpach"
+   },
+   {
+    "id": "50762585",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "url": "https://an.dywa.ng/ecc.html",
+    "points": 1006,
+    "comments": 680,
+    "author": "cbeuw"
+   },
+   {
+    "id": "50749376",
+    "title": "Prelude 9B open European model",
+    "url": "https://openeurollm.eu/blog/prelude-announcement",
+    "points": 987,
+    "comments": 274,
+    "author": "magru"
+   },
+   {
+    "id": "50784883",
+    "title": "Making open-source models reliable research assistants for mathematicians",
+    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "points": 977,
+    "comments": 348,
+    "author": "iamjs"
+   },
+   {
+    "id": "50698903",
+    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "points": 956,
+    "comments": 477,
+    "author": "rreyes1979"
+   },
+   {
+    "id": "50744609",
+    "title": "Cloudflare will be fully post-quantum in 2027",
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "points": 928,
+    "comments": 464,
+    "author": "jupenur"
+   },
+   {
+    "id": "50754860",
+    "title": "I quit big tech to build with AI",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "points": 890,
+    "comments": 500,
+    "author": "James_Stryker_D"
+   },
+   {
+    "id": "50770970",
+    "title": "Google Play Integrity locks out alternative operating systems",
+    "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "points": 890,
+    "comments": 489,
+    "author": "DeepLogin"
+   },
+   {
+    "id": "50735572",
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "points": 886,
+    "comments": 568,
+    "author": "jekude"
+   },
+   {
+    "id": "50748168",
+    "title": "How far behind are open-weight models?",
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "points": 832,
+    "comments": 632,
+    "author": "ModelForge"
+   },
+   {
+    "id": "50768834",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
+    "points": 817,
+    "comments": 435,
+    "author": "maplet"
+   },
+   {
+    "id": "50707834",
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "url": "https://cirg.org/statements/1/",
+    "points": 814,
+    "comments": 440,
+    "author": "nwcs"
+   },
+   {
+    "id": "50716305",
+    "title": "Cryptopocalypse",
+    "url": "https://www.argmin.net/p/cryptopocalypse",
+    "points": 786,
+    "comments": 447,
+    "author": "_delirium"
+   },
+   {
+    "id": "50717648",
+    "title": "Michael Caine has died",
+    "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+    "points": 764,
+    "comments": 194,
+    "author": "toomuchtodo"
+   },
+   {
+    "id": "50787332",
+    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+    "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+    "points": 762,
+    "comments": 425,
+    "author": "cdrnsf"
+   },
+   {
+    "id": "50714945",
+    "title": "Advent of Code 2026",
+    "url": "https://adventofcode.com/2026",
+    "points": 762,
+    "comments": 7,
+    "author": "meffmadd"
+   },
+   {
+    "id": "50698717",
+    "title": "Advent of Code 2026",
+    "url": "https://adventofcode.com/",
+    "points": 743,
+    "comments": 666,
+    "author": "saisundar"
+   },
+   {
+    "id": "50757517",
+    "title": "Intellectual Debt After Generative AI",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "points": 740,
+    "comments": 499,
+    "author": "theanonymousone"
+   }
+  ]
+ }
+}
