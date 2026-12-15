@@ -978,5 +978,250 @@
     "author": "theanonymousone"
    }
   ]
+ },
+ "2026-W50": {
+  "week_start": "2026-12-07T00:00:00+00:00",
+  "stories": [
+   {
+    "id": "50837118",
+    "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+    "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+    "points": 3114,
+    "comments": 894,
+    "author": "hyperknot"
+   },
+   {
+    "id": "50852005",
+    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "points": 2099,
+    "comments": 1021,
+    "author": "theorchid"
+   },
+   {
+    "id": "50857431",
+    "title": "GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "points": 1771,
+    "comments": 1008,
+    "author": "sfkgtbor"
+   },
+   {
+    "id": "50805617",
+    "title": "Tell HN: Ten years ago I asked HN for help",
+    "url": "https://news.ycombinator.com/item?id=50805617",
+    "points": 1552,
+    "comments": 261,
+    "author": "throwAwayXYZ69"
+   },
+   {
+    "id": "50810966",
+    "title": "Nano Banana 3",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "points": 1317,
+    "comments": 595,
+    "author": "ollin"
+   },
+   {
+    "id": "50826306",
+    "title": "The internet needs new locks. Don't let NSA pick them",
+    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+    "points": 1315,
+    "comments": 554,
+    "author": "charlieok"
+   },
+   {
+    "id": "50798828",
+    "title": "Thank You HN: Six Years of Mathematics",
+    "url": "https://news.ycombinator.com/item?id=50798828",
+    "points": 1292,
+    "comments": 171,
+    "author": "susam"
+   },
+   {
+    "id": "50836021",
+    "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+    "points": 1215,
+    "comments": 733,
+    "author": "janee"
+   },
+   {
+    "id": "50808749",
+    "title": "Ask HN: I'm burned out",
+    "url": "https://news.ycombinator.com/item?id=50808749",
+    "points": 1167,
+    "comments": 660,
+    "author": "allanmacgregor"
+   },
+   {
+    "id": "50848787",
+    "title": "Is your son an open source AI hacker?",
+    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "points": 1162,
+    "comments": 203,
+    "author": "lxe"
+   },
+   {
+    "id": "50826766",
+    "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+    "url": "https://twitter.com/i/trending/2130681329087906197",
+    "points": 1158,
+    "comments": 689,
+    "author": "bigwheels"
+   },
+   {
+    "id": "50809071",
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "points": 1118,
+    "comments": 684,
+    "author": "encyclopedism"
+   },
+   {
+    "id": "50810882",
+    "title": "The EU is sneaking Chat Control through the backdoor",
+    "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+    "points": 1086,
+    "comments": 481,
+    "author": "iamnothere"
+   },
+   {
+    "id": "50842081",
+    "title": "Evangelion UI",
+    "url": "https://www.ff.bio/ui/evangelion",
+    "points": 1082,
+    "comments": 198,
+    "author": "frownyface"
+   },
+   {
+    "id": "50797973",
+    "title": "Ask HN: Is learning a waste of time?",
+    "url": "https://news.ycombinator.com/item?id=50797973",
+    "points": 1040,
+    "comments": 925,
+    "author": "dylanhouli"
+   },
+   {
+    "id": "50854703",
+    "title": "Stop the STOP CSAM Act",
+    "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+    "points": 1035,
+    "comments": 336,
+    "author": "matthewdgreen"
+   },
+   {
+    "id": "50850418",
+    "title": "OpenFace – A permanent archive for open-source AI models",
+    "url": "https://openface.co/",
+    "points": 1006,
+    "comments": 184,
+    "author": "RachelF"
+   },
+   {
+    "id": "50836606",
+    "title": "New Danish social network Theta reaches 86k users in two days",
+    "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+    "points": 1004,
+    "comments": 459,
+    "author": "qznc"
+   },
+   {
+    "id": "50847856",
+    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+    "points": 984,
+    "comments": 509,
+    "author": "toss1"
+   },
+   {
+    "id": "50861500",
+    "title": "How Diplomats See the World",
+    "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+    "points": 945,
+    "comments": 215,
+    "author": "jdjxicndkso"
+   },
+   {
+    "id": "50822944",
+    "title": "Why are we taking AI executives seriously?",
+    "url": "https://news.ycombinator.com/item?id=50822944",
+    "points": 852,
+    "comments": 794,
+    "author": "blackcatsec"
+   },
+   {
+    "id": "50843521",
+    "title": "Attention really is all you need",
+    "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+    "points": 846,
+    "comments": 299,
+    "author": "nick007"
+   },
+   {
+    "id": "50807594",
+    "title": "Security Update Regarding HashiCorp CI Systems",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+    "points": 802,
+    "comments": 350,
+    "author": "Arqu"
+   },
+   {
+    "id": "50802204",
+    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+    "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+    "points": 790,
+    "comments": 771,
+    "author": "magoghm"
+   },
+   {
+    "id": "50795676",
+    "title": "Materia-UI: A Final Fantasy VII UI component library",
+    "url": "https://www.materia-ui.com/",
+    "points": 785,
+    "comments": 163,
+    "author": "harmoni-pet"
+   },
+   {
+    "id": "50843712",
+    "title": "GitLab pushes a prompt injection to every instance",
+    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "points": 781,
+    "comments": 417,
+    "author": "gwehrli"
+   },
+   {
+    "id": "50863065",
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "points": 781,
+    "comments": 218,
+    "author": "LatentFox"
+   },
+   {
+    "id": "50818064",
+    "title": "Anneal – Formal verification for Rust programs in Lean 4",
+    "url": "https://github.com/google/anneal",
+    "points": 775,
+    "comments": 221,
+    "author": "droidjj"
+   },
+   {
+    "id": "50837516",
+    "title": "Qwen-SVG",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "points": 766,
+    "comments": 109,
+    "author": "theanonymousone"
+   },
+   {
+    "id": "50800677",
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "points": 764,
+    "comments": 181,
+    "author": "acossta"
+   }
+  ]
  }
 }
